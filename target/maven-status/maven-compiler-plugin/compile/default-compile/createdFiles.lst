@@ -1,0 +1,7 @@
+com\tata\entities\FinancialAdvisor.class
+com\tata\DataModelApplication.class
+com\tata\entities\Portfolio.class
+com\tata\entities\Security.class
+com\tata\entities\SecurityCategory.class
+com\tata\entities\PortfolioSecurity.class
+com\tata\entities\Client.class
